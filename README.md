@@ -2,6 +2,10 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0E75B6,100:0B1F3A&height=190&section=header&text=Abu%20Bakar%20Siddique&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Full%20Stack%20Developer%20%7C%20React%20Native%20%E2%80%A2%20MERN%20%E2%80%A2%20Next.js%20%E2%80%A2%20TypeScript&descAlignY=57&descSize=16" />
 
+<img src="https://iamabubakar.site/profile-photo" width="190" height="190" alt="Abu Bakar Siddique" />
+
+<br>
+
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=1000&lines=Building+Scalable+Web+and+Mobile+Applications;AI+Chatbots+and+Automation;Open+to+Freelance+and+Remote+Work" />
 
 <br>
