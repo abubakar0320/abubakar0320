@@ -25,6 +25,28 @@ I work as a **Freelance Full Stack Developer** and as **IT and System Administra
 
 My portfolio has **7 projects** and **13 certificates**. My Final Year Project is **EvoGuard AI**, a defense system that learns from every attack. I am open to **freelance and remote work** worldwide.
 
+## Proof of Work
+
+| Live System | Real Impact |
+| :--- | :--- |
+| **[جامعہ شیرربانی](https://jamiashererabbani.com)** | Official institute platform serving **1,006 students**: admissions, **590 roll number slips** ready to download, **261 result cards**, notices and an AI chatbot answering in Urdu and English |
+| **[iamabubakar.site](https://iamabubakar.site)** | Portfolio with live GitHub API projects, 7 projects, 13 certificates and CV download |
+| **[EstateHub](https://estatehub.site)** | Live property platform with authentication, listings and dashboard analytics |
+
+## Open Source
+
+- **86+ merged pull requests** across my projects and open source, Pull Shark x2
+- Contributor to **[TensorPass AI Connect](https://github.com/tensorpass/aiconnect/pull/1622)**, fix with 2,703 tests passing
+- **GitHub Developer Program Member**, building with the GitHub API on my portfolio
+- Preparing for **Google Summer of Code 2027**
+
+## What I Build
+
+- **Web platforms** with Next.js, React, TypeScript and Tailwind CSS
+- **Backend systems** with Node.js, Express, MongoDB, MySQL and Supabase, RESTful APIs
+- **AI features**, chatbots, automation and database-driven products
+- **Mobile apps** with React Native
+
 ## 🛠️ Technology Stack
 
 <div align="center">
