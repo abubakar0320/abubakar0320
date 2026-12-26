@@ -75,20 +75,16 @@ My **Final Year Project**: a defense system that learns from every attack, makin
 </tr>
 </table>
 
-## 📊 GitHub Statistics
+## 📊 Technical Graphs
 
 <div align="center">
 
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abubakar0320&theme=tokyonight)
-
 ![Repos per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abubakar0320&theme=tokyonight)
 ![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abubakar0320&theme=tokyonight)
+
 ![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abubakar0320&theme=tokyonight)
 
 ![Contribution Graph](https://ghchart.rshah.org/0E75B6/abubakar0320)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=abubakar0320&theme=tokyonight&hide_border=true)
-![Productive Time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=abubakar0320&theme=tokyonight&utcOffset=5)
 
 </div>
 
