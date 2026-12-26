@@ -85,6 +85,8 @@ My **Final Year Project**: a defense system that learns from every attack, makin
 ![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abubakar0320&theme=tokyonight)
 ![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abubakar0320&theme=tokyonight)
 
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=abubakar0320&theme=tokyo-night&hide_border=true&area=true)
+
 </div>
 
 <div align="center">
