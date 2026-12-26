@@ -79,12 +79,11 @@ My **Final Year Project**: a defense system that learns from every attack, makin
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=abubakar0320&show_icons=true&theme=tokyonight&count_private=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abubakar0320&layout=compact&theme=tokyonight" />
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abubakar0320&theme=tokyonight)
 
-<br><br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=abubakar0320&theme=tokyonight" />
+![Repos per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abubakar0320&theme=tokyonight)
+![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abubakar0320&theme=tokyonight)
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abubakar0320&theme=tokyonight)
 
 </div>
 
